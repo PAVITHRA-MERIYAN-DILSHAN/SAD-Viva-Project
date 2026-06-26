@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report_with_customers_data" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bb61712b-ea8d-4b07-893e-62cbf41328c1">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="customer Data"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM `filmdark`.`customers`;]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<field name="mobile" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="mobile"/>
+		<property name="com.jaspersoft.studio.field.label" value="mobile"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<field name="film_name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="film_name"/>
+		<property name="com.jaspersoft.studio.field.label" value="film_name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<field name="show_time" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="show_time"/>
+		<property name="com.jaspersoft.studio.field.label" value="show_time"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<field name="gender" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="gender"/>
+		<property name="com.jaspersoft.studio.field.label" value="gender"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customers"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="66" splitType="Stretch">
+			<staticText>
+				<reportElement mode="Opaque" x="120" y="10" width="304" height="50" forecolor="#086E52" uuid="2a600843-c2ef-46a3-acfe-6f392999af72"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="24"/>
+				</textElement>
+				<text><![CDATA[Customers Data]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="44" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="45" height="30" uuid="aa55b90e-5ad0-43d8-afc6-803ebe0877d2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="60" y="0" width="70" height="30" uuid="11fee0ef-d491-49e1-826a-cb6ba7d1b8b2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="140" y="0" width="100" height="30" uuid="fd1a1868-6dfb-423a-ab47-fc54e1cf4fc1"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[Mobile]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="260" y="0" width="100" height="30" uuid="d3ff49f7-efb1-4e54-9350-618ad0ba8b2a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[Film Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="380" y="0" width="100" height="30" uuid="52684f7b-4bf4-4ea8-aa81-543272174f0a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[Show Time]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="490" y="0" width="58" height="30" uuid="e72d994e-0453-4a88-8361-52dcfaa7cbe7"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="13"/>
+				</textElement>
+				<text><![CDATA[Gender]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="0" y="40" width="45" height="1" backcolor="#050505" uuid="8356f16f-a2a2-4758-85c8-a4425106aa5b"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="60" y="40" width="70" height="1" backcolor="#050505" uuid="e9add417-4d33-4c65-a92e-ceaac1b58a25"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="140" y="40" width="100" height="1" backcolor="#050505" uuid="d6f7f595-d21b-4db7-b4c7-d43398c9bfb0"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="40" width="100" height="1" backcolor="#050505" uuid="baef3eb3-e66c-4a62-9b72-24e84ceed570"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="380" y="39" width="100" height="1" backcolor="#050505" uuid="1f837c99-723d-483a-83c2-8bac221c54fc"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="490" y="39" width="58" height="1" backcolor="#050505" uuid="15814c0a-537c-4df3-841f-d2c147a70510"/>
+			</rectangle>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="44" splitType="Stretch">
+			<textField>
+				<reportElement mode="Opaque" x="0" y="10" width="45" height="30" forecolor="#3E3F47" uuid="0d7351a3-b782-4fb8-b534-ece0ed0477b6">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f4476bc6-5c94-4a28-953e-2144b8d1768f"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Opaque" x="60" y="10" width="70" height="30" forecolor="#3E3F47" uuid="dd69f391-791b-4f3f-a1bd-7fe0065e4ed1">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ec8e5fa8-b6f5-47de-aa1a-4376d4028cf1"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Opaque" x="140" y="10" width="100" height="30" forecolor="#3E3F47" uuid="f81e6910-cc7f-4866-a82a-f006e4d88602">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0543a5f2-04bd-4719-9d88-7195e6f15c85"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{mobile}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Opaque" x="260" y="10" width="100" height="30" forecolor="#3E3F47" uuid="38c8ea40-70e8-475a-a658-f2a4e4dbd6a5">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="92ee904e-8756-48f9-a156-d9b8bc67ba56"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{film_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Opaque" x="380" y="10" width="100" height="30" forecolor="#3E3F47" uuid="9d6108c7-8329-4ad3-a1b7-4ff35a042743">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="243cd53a-959d-4df6-9c39-dffde46ab114"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{show_time}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Opaque" x="490" y="10" width="58" height="30" forecolor="#3E3F47" uuid="4f234833-6401-4274-82ae-3b0c1aa21ffe">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="22c01399-21ff-4473-beee-680d1663a7f2"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{gender}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
